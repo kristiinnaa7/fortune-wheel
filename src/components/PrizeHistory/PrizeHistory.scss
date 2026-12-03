@@ -1,0 +1,20 @@
+@use '../../styles/variables' as *;
+
+.prize-history {
+  width: min(88vw, 320px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  &__item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.45rem 0;
+    border-bottom: 1px solid rgba($cream, 0.15);
+
+    &:first-child strong { color: $brass; }
+    &--jackpot strong { color: $coral; }
+  }
+
+  &__empty { margin: 0; opacity: 0.7; }
+}

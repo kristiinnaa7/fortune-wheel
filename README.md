@@ -35,3 +35,4 @@ Prizes in `config/prizes.ts` must follow the slice order of `assets/wheel.png` (
 
 Install the Spine web player: `npm i @esotericsoftware/spine-player`.
 Create `components/Jackpot/SpineJackpot.tsx` that mounts a `SpinePlayer` in a `useEffect` (with `jsonUrl`, `atlasUrl`, `animation`, `alpha: true`, `backgroundColor: '#00000000'`) and disposes it on unmount. Put your exported files in `public/spine/`, then render the component in `JackpotOverlay.tsx` where the comment is. Redux and the rest of the app stay unchanged.
+# fortune-wheel

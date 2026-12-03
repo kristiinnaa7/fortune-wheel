@@ -1,0 +1,16 @@
+@use './styles/variables' as *;
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.6rem;
+  padding: 2rem 1rem 3rem;
+
+  &__title {
+    margin: 0;
+    font-family: $font-display;
+    font-size: clamp(2rem, 6vw, 3rem);
+    font-weight: 400;
+  }
+}

@@ -1,0 +1,35 @@
+@use '../../styles/variables' as *;
+
+.jackpot {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: grid;
+  place-items: center;
+  background: rgba($felt-deep, 0.6);
+
+  &__banner {
+    position: relative;
+    text-align: center;
+    animation: pop 0.5s cubic-bezier(0.2, 1.4, 0.4, 1);
+  }
+
+  &__title {
+    margin: 0;
+    font-family: $font-display;
+    font-size: clamp(3.5rem, 14vw, 7rem);
+    color: $brass;
+    text-shadow: 0 5px 0 $brass-dark, 0 12px 30px rgba(0, 0, 0, 0.6);
+  }
+
+  &__amount {
+    margin: 0.4rem 0 0;
+    font-family: $font-display;
+    font-size: clamp(1.6rem, 6vw, 2.6rem);
+  }
+}
+
+@keyframes pop {
+  from { transform: scale(0.3); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
