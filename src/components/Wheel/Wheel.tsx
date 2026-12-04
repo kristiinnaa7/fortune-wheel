@@ -11,6 +11,7 @@ import './Wheel.scss';
 const Wheel = () => {
   const dispatch = useAppDispatch();
   const rotation = useAppSelector((s) => s.wheel.rotation);
+  const spinning = useAppSelector((s) => s.wheel.status === 'spinning');
 
   const handleTransitionEnd = (e: TransitionEvent<HTMLDivElement>) => {
     // Ignore bubbling transitions from child elements.
@@ -23,7 +24,7 @@ const Wheel = () => {
     <div className="wheel">
       <Pointer />
       <div
-        className="wheel__rotor"
+        className={spinning ? 'wheel__rotor wheel__rotor--spinning' : 'wheel__rotor'}
         style={{ transform: `rotate(${rotation}deg)` }}
         onTransitionEnd={handleTransitionEnd}
       >

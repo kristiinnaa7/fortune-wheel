@@ -1,20 +1,44 @@
 @use '../../styles/variables' as *;
 
 .prize-history {
-  width: min(88vw, 320px);
-  margin: 0;
-  padding: 0;
-  list-style: none;
+  width: 100%;
+  padding: 1.1rem 1.25rem;
+  background: rgb(240 139 20 / 65%);
+  border: 1px solid rgba($brass, 0.35);
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+
+  &__title {
+    margin: 0 0 0.8rem;
+    font-family: $font-display;
+    font-size: 1.15rem;
+    font-weight: 400;
+    -webkit-text-stroke: 1px #000000;
+    color: $brass;
+  }
+
+  &__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
 
   &__item {
     display: flex;
     justify-content: space-between;
+    gap: 1rem;
     padding: 0.45rem 0;
     border-bottom: 1px solid rgba($cream, 0.15);
 
+    &:last-child { border-bottom: 0; }
     &:first-child strong { color: $brass; }
     &--jackpot strong { color: $coral; }
   }
 
-  &__empty { margin: 0; opacity: 0.7; }
+  &__empty {
+    margin: 0;
+    opacity: 0.7;
+    font-size: 0.95rem;
+    line-height: 1.4;
+  }
 }

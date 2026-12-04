@@ -1,0 +1,24 @@
+@use 'variables' as *;
+
+@mixin game-button {
+  padding: clamp(0.6rem, 1.5vh, 0.9rem) clamp(1.6rem, 4.5vh, 2.6rem);
+  font-family: $font-display;
+  font-size: clamp(1rem, 2.2vh, 1.3rem);
+  color: $felt-deep;
+  background: $brass;
+  border: 0;
+  border-radius: 999px;
+  box-shadow: 0 6px 0 $brass-dark, 0 12px 20px rgba(0, 0, 0, 0.4);
+  -webkit-text-stroke: 1px #562405;
+  cursor: pointer;
+  transition: transform 0.1s, box-shadow 0.1s;
+
+  &:hover:not(:disabled) { transform: translateY(-2px); }
+
+  &:active:not(:disabled) {
+    transform: translateY(5px);
+    box-shadow: 0 1px 0 $brass-dark, 0 4px 8px rgba(0, 0, 0, 0.4);
+  }
+
+  &:disabled { opacity: 0.55; cursor: not-allowed; }
+}

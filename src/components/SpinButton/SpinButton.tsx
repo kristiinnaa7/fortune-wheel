@@ -8,7 +8,7 @@ const SpinButton = () => {
 
   return (
     <button className="spin-button" disabled={spinning} onClick={() => dispatch(spin())}>
-      {spinning ? 'Spinning…' : 'Spin the wheel'}
+      {spinning ? 'Spinning…' : 'Spin'}
     </button>
   );
 };

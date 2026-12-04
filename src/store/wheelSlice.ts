@@ -81,8 +81,19 @@ const wheelSlice = createSlice({
     dismissJackpot(state) {
       state.jackpotActive = false;
     },
+    /** Clears the score and history and returns the wheel to its starting position. */
+    reset(state) {
+      state.status = 'idle';
+      state.rotation = 0;
+      state.targetIndex = null;
+      state.coins = 0;
+      state.spins = 0;
+      state.lastPrize = null;
+      state.history = [];
+      state.jackpotActive = false;
+    },
   },
 });
 
-export const { spin, finishSpin, dismissJackpot } = wheelSlice.actions;
+export const { spin, finishSpin, dismissJackpot, reset } = wheelSlice.actions;
 export default wheelSlice.reducer;

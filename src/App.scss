@@ -1,16 +1,54 @@
-@use './styles/variables' as *;
-
 .app {
+  --app-gap: clamp(0.5rem, 1.4vh, 1.6rem);
+
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 1.6rem;
-  padding: 2rem 1rem 3rem;
+  padding: clamp(0.5rem, 1.6vh, 2rem) 1rem clamp(0.75rem, 2.2vh, 3rem);
 
-  &__title {
-    margin: 0;
-    font-family: $font-display;
-    font-size: clamp(2rem, 6vw, 3rem);
-    font-weight: 400;
+  &__main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--app-gap);
+  }
+
+  &__banner {
+    display: block;
+    width: min(92vw, 620px, 58vh);
+    height: auto;
+    margin-top: clamp(0.25rem, 1vh, 1.5rem);
+  }
+
+  // Sized to the wheel so the side panel can sit beside it without shifting the
+  // banner, wheel and buttons away from the centre.
+  &__wheel-area {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  &__side {
+    position: absolute;
+    top: 50%;
+    left: calc(100% + 1.5rem);
+    width: min(88vw, 240px);
+    transform: translateY(-50%);
+  }
+
+  &__controls {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: clamp(0.25rem, 1vh, 1.5rem);
+  }
+
+  @media (max-width: 990px) {
+    &__side {
+      position: static;
+      transform: none;
+    }
   }
 }

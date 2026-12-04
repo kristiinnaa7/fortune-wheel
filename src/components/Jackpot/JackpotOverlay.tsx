@@ -25,7 +25,7 @@ const JackpotOverlay = () => {
       {/* A Spine animation could be mounted here, see README. */}
       <div className="jackpot__banner">
         <h2 className="jackpot__title">Jackpot!</h2>
-        <p className="jackpot__amount">+{prize.coins.toLocaleString()} coins</p>
+        <p className="jackpot__amount">+{prize.coins.toLocaleString()} </p>
       </div>
     </div>
   );

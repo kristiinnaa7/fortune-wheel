@@ -12,15 +12,20 @@ npm run dev
 ```
 src/
   config/prizes.ts          prize list, weights, weighted random pick
+  config/wheelArt.ts        label sprite crops + jackpot artwork
   store/wheelSlice.ts       all state: rotation, coins, history, jackpot flag
   components/
     Wheel/                  Wheel (rotor + image), WheelLabel, Pointer
     SpinButton/             dispatches spin()
+    ResetButton/            clears coins, history and wheel position
     CoinCounter/            shows the running total
     PrizeHistory/           last few results
     Jackpot/                JackpotOverlay + CoinFountain
   utils/geometry.ts         wheel size and label radius
   assets/wheel.png          wheel artwork (8 slices)
+  assets/banner.png         "Fortune Wheel" title banner
+  assets/numbers-sprite.png number labels (10, 25, 50, 75, 100, 200, 500)
+  assets/jackpot.png        jackpot slice label
 ```
 
 ## Flow

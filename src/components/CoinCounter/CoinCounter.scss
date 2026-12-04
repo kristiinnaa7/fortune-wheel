@@ -4,18 +4,20 @@
   display: flex;
   align-items: center;
   gap: 0.6rem;
+  color: #ff7100;
+  margin-bottom: 15px;
 
   &__icon {
-    width: 2rem;
-    height: 2rem;
+    width: clamp(1.4rem, 3.6vh, 2rem);
+    height: clamp(1.4rem, 3.6vh, 2rem);
     border-radius: 50%;
-    background: radial-gradient(circle at 35% 30%, #fff1b8, $brass 55%, $brass-dark);
+    background: radial-gradient(circle at 35% 30%, #f6e9b3, #f2b630 55%, #dde034);
     border: 2px solid $brass-dark;
   }
 
   &__value {
     font-family: $font-display;
-    font-size: 2.6rem;
+    font-size: clamp(1.7rem, 4.4vh, 2.6rem);
     line-height: 1;
     animation: bump 0.4s ease-out;
   }
